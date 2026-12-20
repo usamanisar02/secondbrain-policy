@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Second Brain, a personal productivity and organization app.">
+  <meta name="theme-color" content="#111827">
+  <title>Privacy Policy | Second Brain</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f6fb;
+      --surface: #ffffff;
+      --text: #182033;
+      --muted: #657087;
+      --accent: #6257d9;
+      --accent-soft: #eeecff;
+      --border: #e6e8f0;
+      --shadow: 0 18px 55px rgba(25, 32, 55, .07);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .hero {
+      padding: 64px 22px 56px;
+      color: white;
+      background: radial-gradient(circle at 85% 15%, rgba(168, 85, 247, .55), transparent 32%),
+                  linear-gradient(135deg, #28245f, #5145b8 58%, #7665e8);
+    }
+    .hero-inner, main, footer { width: min(920px, calc(100% - 36px)); margin: 0 auto; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 7px 13px; border: 1px solid rgba(255,255,255,.25);
+      border-radius: 999px; background: rgba(255,255,255,.10);
+      font-size: 13px; font-weight: 650; letter-spacing: .02em;
+    }
+    .brand-mark {
+      display: grid; place-items: center; width: 27px; height: 27px;
+      border-radius: 9px; background: white; color: #5145b8; font-weight: 850;
+    }
+    h1 { margin: 22px 0 8px; font-size: clamp(2.25rem, 6vw, 3.7rem); line-height: 1.1; letter-spacing: -.045em; }
+    .hero p { max-width: 660px; margin: 12px 0 0; color: rgba(255,255,255,.84); font-size: 1.05rem; }
+    .updated { margin-top: 22px; color: rgba(255,255,255,.75); font-size: .9rem; }
+    main { padding: 34px 0 56px; }
+    .notice {
+      margin-bottom: 22px; padding: 18px 20px; border: 1px solid #dcd8ff;
+      border-radius: 16px; background: var(--accent-soft); color: #38316f;
+    }
+    .layout { display: grid; grid-template-columns: 225px minmax(0, 1fr); gap: 22px; align-items: start; }
+    nav, article {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; box-shadow: var(--shadow);
+    }
+    nav { position: sticky; top: 18px; padding: 18px; }
+    nav strong { display: block; margin: 0 0 10px; font-size: .9rem; }
+    nav a { display: block; padding: 6px 0; color: var(--muted); font-size: .88rem; }
+    nav a:hover { color: var(--accent); }
+    article { padding: clamp(22px, 4vw, 42px); }
+    section { scroll-margin-top: 20px; }
+    section + section { margin-top: 34px; padding-top: 29px; border-top: 1px solid var(--border); }
+    h2 { margin: 0 0 12px; font-size: 1.35rem; letter-spacing: -.02em; }
+    h3 { margin: 20px 0 7px; font-size: 1.02rem; }
+    p { margin: 9px 0; color: #424d62; }
+    ul { margin: 10px 0; padding-left: 22px; color: #424d62; }
+    li { margin: 6px 0; }
+    .callout { padding: 15px 17px; margin: 15px 0; border-left: 3px solid var(--accent); border-radius: 8px; background: #f7f6ff; }
+    .placeholder {
+      padding: 2px 6px; border-radius: 5px; background: #fff2cc; color: #684b00;
+      font-weight: 650;
+    }
+    footer { padding: 0 0 35px; color: var(--muted); font-size: .88rem; text-align: center; }
+    @media (max-width: 760px) {
+      .hero { padding: 48px 0 42px; }
+      .layout { grid-template-columns: 1fr; }
+      nav { position: static; }
+      nav .links { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 12px; }
+    }
+    @media (max-width: 420px) {
+      nav .links { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand"><span class="brand-mark">2B</span> SECOND BRAIN</div>
+      <h1>Privacy Policy</h1>
+      <p>Your personal space for organizing tasks, notes, habits, goals, and everyday plans. This page explains what information Second Brain handles and how it is protected.</p>
+      <div class="updated">Effective date: December 20, 2026 · Last updated: December 20, 2026</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="notice">
+      <strong>Important setup note for the app owner:</strong>
+      The developer and contact details have been added. Before publishing, verify that the Firebase services and data practices described below match the app's actual implementation.
+    </div>
+
+    <div class="layout">
+      <nav aria-label="Policy contents">
+        <strong>On this page</strong>
+        <div class="links">
+          <a href="#introduction">Introduction</a>
+          <a href="#information">Information we collect</a>
+          <a href="#use">How we use information</a>
+          <a href="#firebase">Firebase & third parties</a>
+          <a href="#sharing">Sharing & disclosure</a>
+          <a href="#security">Data security</a>
+          <a href="#retention">Data retention</a>
+          <a href="#deletion">Your choices & deletion</a>
+          <a href="#children">Children's privacy</a>
+          <a href="#international">International transfers</a>
+          <a href="#changes">Policy changes</a>
+          <a href="#contact">Contact us</a>
+        </div>
+      </nav>
+
+      <article>
+        <section id="introduction">
+          <h2>1. Introduction</h2>
+          <p>This Privacy Policy applies to the Second Brain mobile application (the “App”), provided by <span class="placeholder">TN Tech Studio</span> (“we,” “us,” or “our”). It describes how information is collected, used, stored, and disclosed when you use the App.</p>
+          <p>Second Brain helps users organize personal information such as tasks, notes, habits, goals, reminders, plans, and related content. The App uses Firebase services for account and cloud data functionality. The App does not provide AI-powered features and does not send your content to an AI service.</p>
+          <p>By using the App, you acknowledge the practices described in this Policy. If you do not agree, please stop using the App.</p>
+        </section>
+
+        <section id="information">
+          <h2>2. Information we collect</h2>
+          <p>The information handled by the App depends on the features you use and the permissions you grant.</p>
+          <h3>2.1 Account information</h3>
+          <p>When you create or use an account, we may process information such as:</p>
+          <ul>
+            <li>Your email address;</li>
+            <li>Your name or display name, if you provide it;</li>
+            <li>A Firebase user identifier associated with your account; and</li>
+            <li>Authentication and account status information needed to sign you in and maintain your account.</li>
+          </ul>
+          <h3>2.2 Content you add</h3>
+          <p>To provide the App's organization features, we process the content you choose to save, which may include tasks, notes, habits, goals, plans, reminder details, links, categories, and other entries. This content may contain personal information if you choose to include it. Please avoid storing highly sensitive information unless you are comfortable doing so.</p>
+          <h3>2.3 App and technical information</h3>
+          <p>Firebase and the App may process technical information needed to operate, secure, and troubleshoot the service. Depending on the Firebase products enabled in the released version, this may include device or app instance identifiers, app version, operating system information, IP address, diagnostic events, and authentication or security logs.</p>
+          <div class="callout"><strong>We do not claim to collect analytics, crash reports, contacts, precise location, photos, or other device data unless the corresponding feature or third-party SDK is actually enabled and disclosed in the App.</strong> Update this section if your implementation collects any such information.</div>
+        </section>
+
+        <section id="use">
+          <h2>3. How we use information</h2>
+          <p>We use information only as reasonably necessary to operate and improve Second Brain, including to:</p>
+          <ul>
+            <li>Create and manage your account and authenticate sign-ins;</li>
+            <li>Save, sync, retrieve, and display the entries you create;</li>
+            <li>Provide task, notes, habit, goal, planning, and reminder functionality;</li>
+            <li>Maintain the reliability and security of the App;</li>
+            <li>Respond to support requests and important service-related inquiries;</li>
+            <li>Investigate abuse, fraud, or technical issues; and</li>
+            <li>Meet applicable legal obligations.</li>
+          </ul>
+          <p>Second Brain does not use AI features. We do not intentionally submit your notes, tasks, or other personal content to generative AI providers.</p>
+        </section>
+
+        <section id="firebase">
+          <h2>4. Firebase and third-party services</h2>
+          <p>The App uses Google Firebase, a service provided by Google, to support account authentication and cloud storage or synchronization. Depending on the Firebase products configured in the App, relevant information may be processed by services such as:</p>
+          <ul>
+            <li><strong>Firebase Authentication:</strong> account registration, sign-in, and authentication management.</li>
+            <li><strong>Cloud Firestore or another Firebase database:</strong> storing and synchronizing the information you save in the App, if configured.</li>
+            <li><strong>Firebase App Check or security features:</strong> helping protect backend resources, if enabled.</li>
+            <li><strong>Firebase Crashlytics / Analytics:</strong> only if separately enabled in the released App. Do not include or enable these services without updating the relevant disclosures and store declarations.</li>
+          </ul>
+          <p>Google may process information under its own terms and privacy documentation. Learn more at <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase privacy and security</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+          <p>We do not sell your personal information. We do not use advertising SDKs or share information with advertisers as part of the App's described core functionality. If advertising, analytics, payment, email, backup, or other third-party services are added later, this Policy and the App's disclosures must be updated.</p>
+        </section>
+
+        <section id="sharing">
+          <h2>5. Sharing and disclosure</h2>
+          <p>We do not sell, rent, or trade your personal information. Information may be disclosed only in the following limited circumstances:</p>
+          <ul>
+            <li><strong>Service providers:</strong> to Firebase and other providers strictly where needed to operate the App, subject to their applicable terms and safeguards.</li>
+            <li><strong>Legal requirements:</strong> when disclosure is required by law, regulation, court order, or valid legal process.</li>
+            <li><strong>Safety and protection:</strong> when reasonably necessary to protect users, the App, our rights, or the security of our systems.</li>
+            <li><strong>Business changes:</strong> if the App or its operation is involved in a merger, acquisition, or transfer, subject to applicable law and appropriate safeguards.</li>
+          </ul>
+        </section>
+
+        <section id="security">
+          <h2>6. Data security</h2>
+          <p>We use reasonable technical and organizational measures designed to protect information against unauthorized access, loss, misuse, alteration, or disclosure. Firebase provides infrastructure security features, and access to cloud data should be controlled through properly configured authentication and database security rules.</p>
+          <p>No internet transmission or electronic storage system is completely secure. We cannot guarantee absolute security. You are responsible for keeping your sign-in credentials confidential and for using a secure device.</p>
+          <div class="callout"><strong>Developer action:</strong> Configure and test Firebase Security Rules so users can access only their own records. Never publish service-account credentials, private API keys, or other secrets in the GitHub repository.</div>
+        </section>
+
+        <section id="retention">
+          <h2>7. Data retention</h2>
+          <p>We retain account information and the content associated with your account for as long as needed to provide the App, maintain your account, resolve disputes, enforce agreements, and meet legal requirements. Retention periods may vary depending on the type of information and the reason it is processed.</p>
+          <p>Some limited records may remain in secure backups or logs for a reasonable period after deletion, where technically necessary or legally permitted. Such data will be deleted or de-identified according to the applicable retention process.</p>
+        </section>
+
+        <section id="deletion">
+          <h2>8. Your choices and data deletion</h2>
+          <p>You may request access to, correction of, or deletion of personal information associated with your Second Brain account, subject to applicable law.</p>
+          <h3>How to request account and data deletion</h3>
+          <ol>
+            <li>Send an email to <span class="placeholder">tntechnologies38@gmail.com</span> from the email address associated with your Second Brain account.</li>
+            <li>Use the subject line <strong>“Second Brain – Account and Data Deletion Request.”</strong></li>
+            <li>Tell us that you want your account and associated data deleted. Do not send your password.</li>
+          </ol>
+          <p>After verifying that the request is legitimate, we will process it within a reasonable period and in accordance with applicable legal requirements. Deletion may include your Firebase Authentication account and associated cloud records under our control. Information that must be retained by law, or limited backup copies awaiting scheduled removal, may not be deleted immediately.</p>
+          <p>If the App provides an in-app account deletion option, you may use that option instead. Deleting the App from your device does not necessarily delete your account or cloud-stored data.</p>
+          <p>You can also contact us to request correction of inaccurate account information or ask questions about the information associated with your account.</p>
+        </section>
+
+        <section id="children">
+          <h2>9. Children's privacy</h2>
+          <p>Second Brain is a general productivity and personal organization app and is not designed specifically for children under 13. We do not knowingly collect personal information from children under 13 without appropriate authorization where required by law. If you believe a child has provided personal information to us, contact us at the address below so we can review and take appropriate action.</p>
+          <p>If the App's intended audience or applicable age threshold differs, this section must be revised to accurately describe the actual audience and legal requirements.</p>
+        </section>
+
+        <section id="international">
+          <h2>10. International data processing</h2>
+          <p>Firebase infrastructure may process or store information in countries other than the country where you live. Where information is transferred internationally, the relevant service providers' safeguards and applicable data protection laws may apply. By using the App, you understand that your information may be processed in locations where the service providers operate.</p>
+        </section>
+
+        <section id="changes">
+          <h2>11. Changes to this Privacy Policy</h2>
+          <p>We may update this Policy when the App, our data practices, or legal requirements change. We will post the revised version on this page and update the “Last updated” date. If a change is material, we will provide additional notice within the App or by another appropriate method where required.</p>
+        </section>
+
+        <section id="contact">
+          <h2>12. Contact us</h2>
+          <p>If you have questions, privacy concerns, or a data deletion request, contact the developer:</p>
+          <ul>
+            <li><strong>App:</strong> Second Brain</li>
+            <li><strong>Developer / Company:</strong> <span class="placeholder">TN Tech Studio</span></li>
+            <li><strong>Email:</strong> <a href="mailto:tntechnologies38@gmail.com"><span class="placeholder">tntechnologies38@gmail.com</span></a></li>
+            <li><strong>Country:</strong> <span class="placeholder">Pakistan</span></li>
+          </ul>
+          <p>Please use the email address above for privacy questions and data deletion requests.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Second Brain. All rights reserved.
+  </footer>
+</body>
+</html>
